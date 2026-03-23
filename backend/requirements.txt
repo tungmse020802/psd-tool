@@ -1,0 +1,7 @@
+fastapi>=0.135,<0.136
+uvicorn[standard]>=0.42,<0.43
+psd-tools>=1.14,<1.15
+pandas>=3.0,<3.1
+Pillow>=12.1,<12.2
+python-multipart>=0.0.22,<0.0.23
+aggdraw>=1.4.1,<1.5
